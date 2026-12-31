@@ -1,5 +1,5 @@
 import React from 'react';
-
+// banner js
 const Banner = () => {
     return (
         <div>
